@@ -1,43 +1,21 @@
-git branch -M main# EcoFinds – Sustainable Second-Hand Marketplace (MVP)
+"# EcoFinds" 
+# EcoFinds 🌱
 
-Modern, pretty, and hackathon-ready. Built with **React + Vite + Tailwind + Firebase**.
+EcoFinds is a web app built using **React + Vite** that helps users discover eco-friendly products and promote sustainable living.
 
-## ✨ Features (MVP)
-- Email/password auth
-- Profile (username, email) – editable dashboard
-- Product CRUD (title, description, category, price, image upload)
-- Feed with search + category filter
-- Product detail page + Add to Cart
-- Cart page with total and mock checkout
-- Previous Purchases placeholder
+## 🚀 Features
+- Product search and filtering  
+- Category-wise organization  
+- Modern, responsive UI  
+- Fast performance with Vite  
 
-## 🧰 Tech
-- React 18, Vite 5
-- TailwindCSS 3
-- Firebase Auth, Firestore, Storage
-- React Router v6
-- Framer Motion + Lucide Icons
+## 🧰 Tech Stack
+- React
+- Vite
+- Tailwind CSS
+- JavaScript (ES6+)
 
-## 🚀 Setup
-
-```bash
-# 1) Install dependencies
-npm install
-
-# 2) Copy env
-cp .env.example .env
-# Fill your Firebase config in .env (keep VITE_ prefixes)
-
-# 3) Run dev
-npm run dev
-```
-
-> If you hit CORS/permissions with Firebase Storage, check your Storage rules in Firebase Console for the hackathon.
-
-## 📁 Useful Paths
-- `src/services/firebaseConfig.js` – reads env from `.env`
-- `src/pages/*` – screens
-- `src/components/*` – UI components
-- `src/context/*` – global auth + cart
-
-Good luck and have fun! 🌿
+## ⚙️ Setup Instructions
+1. Clone this repository  
+   ```bash
+   git clone https://github.com/yourusername/EcoFinds.git
